@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <!-- スマホでも見やすくするための設定（おまけ要素） -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>私の趣味紹介</title>
+  <style>
+    /* ===== ページ全体のデザイン（おまけ要素：背景色・カード風レイアウト） ===== */
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: linear-gradient(180deg, #0b1e3a 0%, #eef4fb 320px);
+      color: #222;
+      line-height: 1.7;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    section {
+      background: #fff;
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 20px 0;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ===== 必須項目① サイズと色が異なる文字 ===== */
+    h1 { font-size: 44px; color: #ffffff; text-align: center; margin: 24px 0 4px; }
+    .subtitle { font-size: 15px; color: #cfe0f5; text-align: center; margin: 0 0 24px; }
+    h2 { font-size: 26px; color: #0b3d91; margin-top: 0; }
+    .accent { color: #d4a017; font-weight: bold; }   /* 色付き文字 */
+    .small-note { font-size: 13px; color: #666; }     /* 小さな文字 */
+
+    img { width: 100%; border-radius: 12px; display: block; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccd6e4; padding: 10px; text-align: left; }
+    th { background: #0b3d91; color: #fff; }
+    a { color: #0b3d91; font-weight: bold; }
+    button {
+      background: #d4a017; color: #fff; border: none; border-radius: 999px;
+      padding: 10px 22px; font-size: 16px; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <!-- 必須項目①：大きな見出し＋小さな説明文＋色付き文字 -->
+  <h1>私の趣味紹介</h1>
+  <p class="subtitle">サッカー観戦・ゲーム・自然の景色</p>
+
+  <section>
+    <h2>⚽ サッカー観戦</h2>
+    <!-- ↓ 自分の言葉に書き換えてみよう -->
+    <p>好きなチームは<span class="accent">レアル・マドリー</span>です。
+       【ここに、好きになったきっかけや観戦の楽しさを1〜2文で書く】</p>
+    <!-- 必須項目⑤：外部リンク -->
+    <p><a href="https://www.realmadrid.com/" target="_blank" rel="noopener">レアル・マドリー公式サイトはこちら</a></p>
+  </section>
+
+  <section>
+    <h2>🎮 ゲーム</h2>
+    <p>よく遊ぶゲームはこの3つです。</p>
+    <!-- 必須項目③：リスト -->
+    <ul>
+      <li>スプラトゥーン</li>
+      <li>VALORANT</li>
+      <li>Apex Legends</li>
+    </ul>
+    <p class="small-note">【ここに、それぞれの好きなところを一言ずつ足すと自分らしいページになる】</p>
+  </section>
+
+  <section>
+    <h2>🌌 自然の景色</h2>
+    <p>夜景や大自然など、自然界隈系の人が行くような場所の景色を見るのが好きです。
+       【ここに、印象に残っている場所や景色を書く】</p>
+    <!-- 必須項目②：写真
+         自分で撮った写真のファイル名を photo.jpg に変えて、
+         この index.html と一緒に GitHub へアップロードすること -->
+    <img src="photo.jpg" alt="自分で撮った自然の景色の写真">
+    <p class="small-note">※写真ファイル名は半角英数字で photo.jpg にすること（.JPG との違いにも注意）</p>
+  </section>
+
+  <section>
+    <h2>趣味まとめ</h2>
+    <!-- 必須項目④：テーブル -->
+    <table>
+      <tr><th>趣味</th><th>楽しみ方</th></tr>
+      <tr><td>サッカー観戦</td><td>レアル・マドリーの試合を見る</td></tr>
+      <tr><td>ゲーム</td><td>スプラトゥーン・VALORANT・Apex Legends を遊ぶ</td></tr>
+      <tr><td>自然の景色</td><td>夜景や大自然を見に行く</td></tr>
+    </table>
+  </section>
+
+  <!-- おまけ要素：ボタンを押すとメッセージが出る仕掛け -->
+  <p style="text-align:center;">
+    <button onclick="alert('最後まで見てくれてありがとう！')">押してみて</button>
+  </p>
+</main>
+</body>
+</html>
